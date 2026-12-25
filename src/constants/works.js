@@ -226,7 +226,7 @@ export const worksData = [
     image: `${BASE}/Image/works/p-victory/p-victory.gif`,
     thumbnail: `${BASE}/Image/works/p-victory/p-victory2.png`, // 一覧のカードだけ GIF ではなくタイトル画面にする
     links: {
-      Youtube: 'https://youtu.be/7Q8nWO0R5as?si=5Co0mNDp8UmHVA2u',
+      Youtube: 'https://youtu.be/fiTdaxOIgJE',
       website: 'https://gameparade.creators-guild.com/works/work-20261104-019/'
     },
   },
