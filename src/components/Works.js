@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
-import { FaExternalLinkAlt, FaGithub, FaGamepad, FaPenFancy, FaSteam, FaGlobe, FaYoutube, FaDesktop, FaChevronLeft, FaChevronRight, FaPlay } from 'react-icons/fa';
+import { FaExternalLinkAlt, FaGithub, FaGamepad, FaPenFancy, FaSteam, FaGlobe, FaYoutube, FaDesktop, FaNewspaper, FaChevronLeft, FaChevronRight, FaPlay } from 'react-icons/fa';
 import { SiNintendoswitch } from 'react-icons/si';
 import { worksData, workOrder } from '../constants/works';
 import { useLang } from '../i18n';
@@ -18,6 +18,7 @@ const LINK_CONFIG = {
   note:      { icon: <FaPenFancy />,        cardLabel: 'note',      modalLabel: 'noteを見る' },
   Youtube:   { icon: <FaYoutube />,         cardLabel: 'YouTube',   modalLabel: 'YouTubeを見る' },
   website:   { icon: <FaGlobe />,           cardLabel: 'Website',   modalLabel: 'Webサイトを見る' },
+  article:   { icon: <FaNewspaper />,       cardLabel: 'Article',   modalLabel: '紹介記事を読む' },
   github:    { icon: <FaGithub />,          cardLabel: 'GitHub',    modalLabel: 'GitHubで見る' },
   pdf:       { icon: <FaExternalLinkAlt />, cardLabel: 'PDF',       modalLabel: 'PDFを見る' },
 };
